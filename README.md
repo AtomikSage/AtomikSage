@@ -1,21 +1,21 @@
-# 👋 Hi! I'm a Systems & Network Engineer
+# 👋 Hi! I'm a Software Developer
 
 ---
 
 ## 🚀 About Me
 
-Systems and network engineer focused on building practical tools that solve real problems: network diagnostics, document processing, and automation of everyday tasks. I develop every project in **Python** and **Rust**, with clean web interfaces and zero unnecessary dependencies. I have hands-on experience in industrial automation (programming controllers in JavaScript) and enterprise infrastructure (Windows Server domains, AD, GPO). Particularly passionate about network infrastructure, self-contained utilities, and making complex things simple.
+Software developer focused on **practical tooling and automation**. I build self-contained utilities that solve real, everyday problems — file management, system administration, developer workflows — and I write every project twice: in **Python** and in **Rust**. Clean web UIs, zero unnecessary dependencies, single-file executables. My background includes industrial automation (programming controllers in JavaScript) and enterprise infrastructure, which taught me to make tools that are reliable and simple enough for anyone to use.
 
 ---
 
 ## 💼 What I Do
 
-- Development of cross-platform utilities in **Python** and **Rust**
-- Network diagnostics and DNS infrastructure tooling
-- **Windows Server administration:** domain deployment, Active Directory, GPO, roaming profiles
-- **Web & file services:** Apache, Samba, SSH
-- **Industrial automation:** Wiren Board controllers, wb-rules engine (JavaScript ES5), relay control, sensors, cron scheduling
-- Building self-contained desktop tools with web-based UIs (no Electron, no bloat)
+- Design and development of **cross-platform utilities** in Python and Rust
+- **Self-contained desktop tools** with local web UIs — no Electron, no bloat, one file to run
+- **Automation of routine tasks:** batch file operations, system cleanup, service monitoring
+- **Developer tooling:** regex testing, HTTP client, JSON utilities, diff, hashing
+- **Industrial automation:** Wiren Board controllers, wb-rules engine (JavaScript ES5), sensors, relay control
+- System-level Windows programming: registry, services, startup, UAC, native dialogs
 
 ---
 
@@ -37,12 +37,12 @@ Systems and network engineer focused on building practical tools that solve real
 
 ## 🎯 Key Skills
 
-- **Network Engineering:** DNS, IPv6, TCP/IP, network diagnostics, Cisco Packet Tracer
-- **System Administration:** Windows Server (AD, GPO, roaming profiles), Linux, SSH
-- **Web Services:** Apache, Nginx, Samba file sharing
+- **Development:** Python, Rust (including from-scratch implementations: regex engine, SHA-256/MD5/SHA-1/SHA-512, JSON parser), JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
+- **Desktop tooling:** local web UIs, single-file executables, native Windows dialogs, UAC, heartbeat auto-shutdown
 - **Industrial Automation:** Wiren Board (wb-rules), Modbus, sensor integration, I/O signal tables
-- **Development:** Python, Rust, JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
-- **3D & Graphics:** Unity basics, 3D editor development
+- **System Administration:** Windows Server (AD, GPO, roaming profiles), Linux, SSH
+- **Web Services:** Apache, Nginx, Samba
+- **Networking:** DNS, IPv6, TCP/IP, Cisco Packet Tracer
 - **DevOps:** Git, GitHub, Docker, CI fundamentals
 
 ---
@@ -149,29 +149,29 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 ## 🚀 Обо мне
 
-Системный и сетевой инженер. Делаю практичные инструменты, решающие реальные задачи: диагностика сети, обработка документов, автоматизация рутины. Каждый проект пишу на **Python** и **Rust** — с аккуратным веб-интерфейсом и без лишних зависимостей. Есть опыт промышленной автоматизации (программирование контроллеров на JavaScript) и корпоративной инфраструктуры (домены Windows Server, AD, GPO). Особенно увлекаюсь сетевой инфраструктурой, самодостаточными утилитами и тем, как сделать сложное простым.
+Разработчик ПО, специализация — **практичные инструменты и автоматизация**. Делаю самодостаточные утилиты, решающие реальные повседневные задачи: работа с файлами, администрирование системы, рабочие процессы разработчика. Каждый проект пишу дважды — на **Python** и на **Rust**. Аккуратные веб-интерфейсы, ноль лишних зависимостей, один исполняемый файл. За плечами — промышленная автоматизация (программирование контроллеров на JavaScript) и корпоративная инфраструктура: это научило меня делать надёжные инструменты, которыми может пользоваться кто угодно.
 
 ---
 
 ## 💼 Чем занимаюсь
 
-- Разработка кроссплатформенных утилит на **Python** и **Rust**
-- Сетевая диагностика и инструменты DNS-инфраструктуры
-- **Администрирование Windows Server:** развёртывание домена, Active Directory, GPO, перемещаемые профили
-- **Веб- и файловые сервисы:** Apache, Samba, SSH
-- **Промышленная автоматизация:** контроллеры Wiren Board, движок wb-rules (JavaScript ES5), управление реле, датчики, расписания cron
-- Самодостаточные десктопные инструменты с веб-интерфейсом (без Electron и лишнего веса)
+- Проектирование и разработка **кроссплатформенных утилит** на Python и Rust
+- **Самодостаточные десктопные инструменты** с локальным веб-интерфейсом — без Electron, без лишнего веса, один файл для запуска
+- **Автоматизация рутины:** пакетные операции с файлами, очистка системы, мониторинг служб
+- **Инструменты разработчика:** тестер регулярных выражений, HTTP-клиент, JSON-утилиты, сравнение текстов, хеширование
+- **Промышленная автоматизация:** контроллеры Wiren Board, движок wb-rules (JavaScript ES5), датчики, управление реле
+- Системное программирование под Windows: реестр, службы, автозагрузка, UAC, нативные диалоги
 
 ---
 
 ## 🎯 Ключевые навыки
 
-- **Сети:** DNS, IPv6, TCP/IP, диагностика, Cisco Packet Tracer
-- **Системное администрирование:** Windows Server (AD, GPO, перемещаемые профили), Linux, SSH
-- **Веб-сервисы:** Apache, Nginx, файловый сервер Samba
+- **Разработка:** Python, Rust (в том числе реализации с нуля: regex-движок, SHA-256/MD5/SHA-1/SHA-512, JSON-парсер), JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
+- **Десктопные инструменты:** локальные веб-интерфейсы, однофайловые .exe, нативные диалоги Windows, UAC, автоотключение по heartbeat
 - **Промышленная автоматизация:** Wiren Board (wb-rules), Modbus, интеграция датчиков, таблицы сигналов I/O
-- **Разработка:** Python, Rust, JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
-- **3D и графика:** основы Unity, разработка 3D-редактора
+- **Системное администрирование:** Windows Server (AD, GPO, перемещаемые профили), Linux, SSH
+- **Веб-сервисы:** Apache, Nginx, Samba
+- **Сети:** DNS, IPv6, TCP/IP, Cisco Packet Tracer
 - **DevOps:** Git, GitHub, Docker, основы CI
 
 ---
