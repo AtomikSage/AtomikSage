@@ -51,7 +51,12 @@ Systems and network engineer focused on building practical tools that solve real
 
 | Проект | Python | Rust |
 |---|---|---|
+| **Net Tools** — сетевой центр: всё нижеперечисленное в одном окне | [→](https://github.com/AtomikSage/net-tools) | — |
 | **Network Tester** — тест скорости 20 DNS-провайдеров, установка DNS одним кликом | [→](https://github.com/AtomikSage/network-tester) | [→ exe](https://github.com/AtomikSage/network-tester-rust) |
+| **Port Scanner** — сканер портов хоста/подсети, пресеты, экспорт CSV | [→](https://github.com/AtomikSage/port-scanner) | [→ exe](https://github.com/AtomikSage/port-scanner-rust) |
+| **LAN Discovery** — кто в сети: IP, имя, MAC, производитель, пинг | [→](https://github.com/AtomikSage/lan-discovery) | [→ exe](https://github.com/AtomikSage/lan-discovery-rust) |
+| **Wi-Fi Analyzer** — сети вокруг, сигнал, загруженность каналов 2.4 ГГц | [→](https://github.com/AtomikSage/wifi-analyzer) | [→ exe](https://github.com/AtomikSage/wifi-analyzer-rust) |
+| **Wake-on-LAN** — пробуждение ПК по сети, список устройств, проверка доступности | [→](https://github.com/AtomikSage/wake-on-lan) | [→ exe](https://github.com/AtomikSage/wake-on-lan-rust) |
 | **Password Generator** — криптостойкие пароли (BCryptGenRandom / secrets) | [→](https://github.com/AtomikSage/password-generator) | [→ exe](https://github.com/AtomikSage/password-generator-rust) |
 | **Office Meta Cleaner** — очистка метаданных из docx/xlsx/pptx | [→](https://github.com/AtomikSage/office-meta-cleaner) | [→ exe](https://github.com/AtomikSage/office-meta-cleaner-rust) |
 | **PDF ↔ DOCX Converter** — движки Word COM и LibreOffice | [→](https://github.com/AtomikSage/pdf-docx-converter) | [→ exe](https://github.com/AtomikSage/pdf-docx-converter-rust) |
