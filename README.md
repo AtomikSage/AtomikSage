@@ -16,7 +16,6 @@ Systems and network engineer focused on building practical tools that solve real
 - **Web & file services:** Apache, Samba, SSH
 - **Industrial automation:** Wiren Board controllers, wb-rules engine (JavaScript ES5), relay control, sensors, cron scheduling
 - Building self-contained desktop tools with web-based UIs (no Electron, no bloat)
-- Teaching and mentoring: explaining complex technical topics in simple terms
 
 ---
 
@@ -45,7 +44,6 @@ Systems and network engineer focused on building practical tools that solve real
 - **Development:** Python, Rust, JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
 - **3D & Graphics:** Unity basics, 3D editor development (coursework)
 - **DevOps:** Git, GitHub, Docker, CI fundamentals
-- **Teaching:** explaining complex topics simply, adapting to any skill level
 
 ---
 
