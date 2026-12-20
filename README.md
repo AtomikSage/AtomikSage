@@ -27,7 +27,7 @@ Systems and network engineer focused on building practical tools that solve real
 
 ### Networking & Systems
 
-[![Systems](https://skillicons.dev/icons?i=windows,linux,debian,nginx,apache,git&theme=dark)](https://skillicons.dev)
+[![Systems](https://skillicons.dev/icons?i=windows,linux,debian,nginx,git,bash&theme=dark)](https://skillicons.dev)
 
 ### Tools & Platforms
 
