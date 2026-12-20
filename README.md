@@ -49,29 +49,59 @@ Systems and network engineer focused on building practical tools that solve real
 
 ## 🔨 Projects
 
-| Проект | Python | Rust |
-|---|---|---|
-| **Net Tools** — сетевой центр: всё нижеперечисленное в одном окне | [→](https://github.com/AtomikSage/net-tools) | — |
-| **Admin Tools** — админ-центр: автозагрузка, службы, hosts, пароли в одном окне | [→](https://github.com/AtomikSage/admin-tools) | — |
-| **File Tools** — файловый центр: дубли, переименование, очистка, PDF/DOCX в одном окне | [→](https://github.com/AtomikSage/file-tools) | — |
-| **Duplicate Finder** — поиск дублей файлов по SHA-256, группы, авторазметка | [→](https://github.com/AtomikSage/duplicate-finder) | [→ exe](https://github.com/AtomikSage/duplicate-finder-rust) |
-| **Batch Renamer** — массовое переименование по шаблону с предпросмотром | [→](https://github.com/AtomikSage/batch-renamer) | [→ exe](https://github.com/AtomikSage/batch-renamer-rust) |
-| **Temp Cleaner** — очистка временных файлов, авто-UAC, отчёт о пропущенных | [→](https://github.com/AtomikSage/temp-cleaner) | [→ exe](https://github.com/AtomikSage/temp-cleaner-rust) |
-| **Network Tester** — тест скорости 20 DNS-провайдеров, установка DNS одним кликом | [→](https://github.com/AtomikSage/network-tester) | [→ exe](https://github.com/AtomikSage/network-tester-rust) |
-| **Port Scanner** — сканер портов хоста/подсети, пресеты, экспорт CSV | [→](https://github.com/AtomikSage/port-scanner) | [→ exe](https://github.com/AtomikSage/port-scanner-rust) |
-| **LAN Discovery** — кто в сети: IP, имя, MAC, производитель, пинг | [→](https://github.com/AtomikSage/lan-discovery) | [→ exe](https://github.com/AtomikSage/lan-discovery-rust) |
-| **Wi-Fi Analyzer** — сети вокруг, сигнал, загруженность каналов 2.4 ГГц | [→](https://github.com/AtomikSage/wifi-analyzer) | [→ exe](https://github.com/AtomikSage/wifi-analyzer-rust) |
-| **Wake-on-LAN** — пробуждение ПК по сети, список устройств, проверка доступности | [→](https://github.com/AtomikSage/wake-on-lan) | [→ exe](https://github.com/AtomikSage/wake-on-lan-rust) |
-| **Startup Manager** — автозагрузка: реестр, папки, планировщик; обратимое отключение | [→](https://github.com/AtomikSage/startup-manager) | [→ exe](https://github.com/AtomikSage/startup-manager-rust) |
-| **Service Watchdog** — мониторинг служб Windows, автоперезапуск при падении | [→](https://github.com/AtomikSage/service-watchdog) | [→ exe](https://github.com/AtomikSage/service-watchdog-rust) |
-| **Hosts Editor** — редактор hosts: профили, бэкапы, flush DNS | [→](https://github.com/AtomikSage/hosts-editor) | [→ exe](https://github.com/AtomikSage/hosts-editor-rust) |
-| **Password Generator** — криптостойкие пароли (BCryptGenRandom / secrets) | [→](https://github.com/AtomikSage/password-generator) | [→ exe](https://github.com/AtomikSage/password-generator-rust) |
-| **Office Meta Cleaner** — очистка метаданных из docx/xlsx/pptx | [→](https://github.com/AtomikSage/office-meta-cleaner) | [→ exe](https://github.com/AtomikSage/office-meta-cleaner-rust) |
-| **PDF ↔ DOCX Converter** — движки Word COM и LibreOffice | [→](https://github.com/AtomikSage/pdf-docx-converter) | [→ exe](https://github.com/AtomikSage/pdf-docx-converter-rust) |
-| **DEC ↔ HEX Converter** — пакетный перевод, история | [→](https://github.com/AtomikSage/dec-hex-converter) | [→ exe](https://github.com/AtomikSage/dec-hex-converter-rust) |
-| **Network Fixer** — диагностика сети Windows (DNS + IPv6) | [→](https://github.com/AtomikSage/network-fixer) | — |
+Каждый проект — в двух реализациях (**Python** + **Rust**) в одном репозитории. Готовый `.exe` — в **Releases**.
 
-> 💡 Все Rust-утилиты — один `.exe` без зависимостей: скачал из **Releases** и запустил.
+### 🧰 Хабы — всё в одном окне
+
+| Проект | Что внутри |
+|---|---|
+| [**Net Tools**](https://github.com/AtomikSage/net-tools) | сетевой центр: DNS-тест, сканер портов, обнаружение устройств, Wi-Fi, WoL |
+| [**Admin Tools**](https://github.com/AtomikSage/admin-tools) | админ-центр: автозагрузка, службы, hosts, генератор паролей |
+| [**File Tools**](https://github.com/AtomikSage/file-tools) | файловый центр: дубли, переименование, очистка, PDF/DOCX, метаданные |
+
+### 🌐 Сеть
+
+| Проект | Описание |
+|---|---|
+| [**Network Tester**](https://github.com/AtomikSage/network-tester) | тест скорости 20 DNS-провайдеров, установка DNS одним кликом |
+| [**Port Scanner**](https://github.com/AtomikSage/port-scanner) | сканер портов хоста/подсети, пресеты, экспорт CSV |
+| [**LAN Discovery**](https://github.com/AtomikSage/lan-discovery) | кто в сети: IP, имя, MAC, производитель, пинг |
+| [**Wi-Fi Analyzer**](https://github.com/AtomikSage/wifi-analyzer) | сети вокруг, сигнал, загруженность каналов 2.4 ГГц |
+| [**Wake-on-LAN**](https://github.com/AtomikSage/wake-on-lan) | пробуждение ПК по сети, список устройств, проверка доступности |
+| [**Network Fixer**](https://github.com/AtomikSage/network-fixer) | диагностика сети Windows (DNS + IPv6) |
+
+### 🛡 Администрирование
+
+| Проект | Описание |
+|---|---|
+| [**Startup Manager**](https://github.com/AtomikSage/startup-manager) | автозагрузка: реестр, папки, планировщик; обратимое отключение |
+| [**Service Watchdog**](https://github.com/AtomikSage/service-watchdog) | мониторинг служб Windows, автоперезапуск при падении |
+| [**Hosts Editor**](https://github.com/AtomikSage/hosts-editor) | редактор hosts: профили, бэкапы, flush DNS |
+| [**Password Generator**](https://github.com/AtomikSage/password-generator) | криптостойкие пароли (BCryptGenRandom / secrets) |
+
+### 📁 Файлы и документы
+
+| Проект | Описание |
+|---|---|
+| [**Duplicate Finder**](https://github.com/AtomikSage/duplicate-finder) | поиск дублей файлов по SHA-256, группы, авторазметка |
+| [**Batch Renamer**](https://github.com/AtomikSage/batch-renamer) | массовое переименование по шаблону с предпросмотром |
+| [**Temp Cleaner**](https://github.com/AtomikSage/temp-cleaner) | очистка временных файлов, авто-UAC, отчёт о пропущенных |
+| [**Office Meta Cleaner**](https://github.com/AtomikSage/office-meta-cleaner) | очистка метаданных из docx/xlsx/pptx |
+| [**PDF ↔ DOCX Converter**](https://github.com/AtomikSage/pdf-docx-converter) | движки Word COM и LibreOffice |
+| [**DEC ↔ HEX Converter**](https://github.com/AtomikSage/dec-hex-converter) | пакетный перевод, история |
+
+### 👨‍💻 Разработка
+
+| Проект | Описание |
+|---|---|
+| [**Dev Tools**](https://github.com/AtomikSage/dev-tools) | хаб разработчика: всё нижеперечисленное в одном окне |
+| [**Regex Tester**](https://github.com/AtomikSage/regex-tester) | подсветка совпадений и групп; в Rust-версии свой regex-движок с нуля |
+| [**HTTP Tester**](https://github.com/AtomikSage/http-tester) | мини-Postman: запрос → статус, заголовки, время |
+| [**JSON Toolkit**](https://github.com/AtomikSage/json-toolkit) | форматирование, валидация, минификация, JSON→CSV, Base64 |
+| [**Diff Viewer**](https://github.com/AtomikSage/diff-viewer) | построчное сравнение текстов с подсветкой |
+| [**Hash Tool**](https://github.com/AtomikSage/hash-tool) | MD5/SHA-1/SHA-256/SHA-512 текста и файлов, сверка с эталоном |
+
+> 💡 Rust-версии — один `.exe` без зависимостей: скачал из **Releases** и запустил.
 > Веб-интерфейс на `localhost`, консоль не показывается, при закрытии вкладки программа выключается сама.
 
 ---
