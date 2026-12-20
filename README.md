@@ -52,6 +52,11 @@ Systems and network engineer focused on building practical tools that solve real
 | Проект | Python | Rust |
 |---|---|---|
 | **Net Tools** — сетевой центр: всё нижеперечисленное в одном окне | [→](https://github.com/AtomikSage/net-tools) | — |
+| **Admin Tools** — админ-центр: автозагрузка, службы, hosts, пароли в одном окне | [→](https://github.com/AtomikSage/admin-tools) | — |
+| **File Tools** — файловый центр: дубли, переименование, очистка, PDF/DOCX в одном окне | [→](https://github.com/AtomikSage/file-tools) | — |
+| **Duplicate Finder** — поиск дублей файлов по SHA-256, группы, авторазметка | [→](https://github.com/AtomikSage/duplicate-finder) | [→ exe](https://github.com/AtomikSage/duplicate-finder-rust) |
+| **Batch Renamer** — массовое переименование по шаблону с предпросмотром | [→](https://github.com/AtomikSage/batch-renamer) | [→ exe](https://github.com/AtomikSage/batch-renamer-rust) |
+| **Temp Cleaner** — очистка временных файлов, авто-UAC, отчёт о пропущенных | [→](https://github.com/AtomikSage/temp-cleaner) | [→ exe](https://github.com/AtomikSage/temp-cleaner-rust) |
 | **Network Tester** — тест скорости 20 DNS-провайдеров, установка DNS одним кликом | [→](https://github.com/AtomikSage/network-tester) | [→ exe](https://github.com/AtomikSage/network-tester-rust) |
 | **Port Scanner** — сканер портов хоста/подсети, пресеты, экспорт CSV | [→](https://github.com/AtomikSage/port-scanner) | [→ exe](https://github.com/AtomikSage/port-scanner-rust) |
 | **LAN Discovery** — кто в сети: IP, имя, MAC, производитель, пинг | [→](https://github.com/AtomikSage/lan-discovery) | [→ exe](https://github.com/AtomikSage/lan-discovery-rust) |
