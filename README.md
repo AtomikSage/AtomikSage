@@ -4,7 +4,7 @@
 
 ## 🚀 About Me
 
-Systems and network engineer focused on building practical tools that solve real problems: network diagnostics, document processing, and automation of everyday tasks. I develop every project in **Python** and **Rust**, with clean web interfaces and zero unnecessary dependencies. Particularly passionate about network infrastructure, Windows environments, and writing fast, self-contained utilities that just work.
+Systems and network engineer focused on building practical tools that solve real problems: network diagnostics, document processing, and automation of everyday tasks. I develop every project in **Python** and **Rust**, with clean web interfaces and zero unnecessary dependencies. I have hands-on experience in industrial automation (programming controllers in JavaScript) and enterprise infrastructure (Windows Server domains, AD, GPO). Particularly passionate about network infrastructure, self-contained utilities, and making complex things simple.
 
 ---
 
@@ -12,9 +12,11 @@ Systems and network engineer focused on building practical tools that solve real
 
 - Development of cross-platform utilities in **Python** and **Rust**
 - Network diagnostics and DNS infrastructure tooling
-- Windows Server administration: **Active Directory, GPO, Apache, Samba**
+- **Windows Server administration:** domain deployment, Active Directory, GPO, roaming profiles
+- **Web & file services:** Apache, Samba, SSH
+- **Industrial automation:** Wiren Board controllers, wb-rules engine (JavaScript ES5), relay control, sensors, cron scheduling
 - Building self-contained desktop tools with web-based UIs (no Electron, no bloat)
-- Industrial automation: controllers, Modbus, scripting on embedded Linux
+- Teaching and mentoring: explaining complex technical topics in simple terms
 
 ---
 
@@ -22,7 +24,7 @@ Systems and network engineer focused on building practical tools that solve real
 
 ### Languages
 
-[![Languages](https://skillicons.dev/icons?i=py,rust,js,bash,powershell,cs&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,rust,js,cs,bash,powershell&theme=dark)](https://skillicons.dev)
 
 ### Networking & Systems
 
@@ -30,18 +32,20 @@ Systems and network engineer focused on building practical tools that solve real
 
 ### Tools & Platforms
 
-[![Tools](https://skillicons.dev/icons?i=docker,visualstudio,vscode,github,postman,wordpress&theme=dark)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=docker,visualstudio,vscode,github,unity,raspberrypi&theme=dark)](https://skillicons.dev)
 
 ---
 
 ## 🎯 Key Skills
 
-- **Network Engineering:** DNS, IPv6, TCP/IP, network diagnostics and troubleshooting
-- **System Administration:** Windows Server, AD, GPO, Linux (Debian-based)
+- **Network Engineering:** DNS, IPv6, TCP/IP, network diagnostics, Cisco Packet Tracer
+- **System Administration:** Windows Server (AD, GPO, roaming profiles), Linux, SSH
 - **Web Services:** Apache, Nginx, Samba file sharing
-- **Development:** Python, Rust, JavaScript (ES5/ES6), PowerShell, Bash
+- **Industrial Automation:** Wiren Board (wb-rules), Modbus, sensor integration, I/O signal tables
+- **Development:** Python, Rust, JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
+- **3D & Graphics:** Unity basics, 3D editor development (coursework)
 - **DevOps:** Git, GitHub, Docker, CI fundamentals
-- **Automation:** scripting, task automation, embedded controllers
+- **Teaching:** explaining complex topics simply, adapting to any skill level
 
 ---
 
@@ -58,6 +62,15 @@ Systems and network engineer focused on building practical tools that solve real
 
 > 💡 Все Rust-утилиты — один `.exe` без зависимостей: скачал из **Releases** и запустил.
 > Веб-интерфейс на `localhost`, консоль не показывается, при закрытии вкладки программа выключается сама.
+
+---
+
+## 🏆 Achievements
+
+- Developed and deployed **industrial automation system** for office premises on Wiren Board controllers (motion/light sensors, relay control, work-hours scenarios)
+- Deployed **Windows Server domain infrastructure** with AD, GPO, and roaming profiles from scratch
+- Set up **Apache web server** and **Samba file server** in enterprise environment
+- Built a full portfolio of **11 open-source utilities** in two languages each (Python + Rust)
 
 ---
 
