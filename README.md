@@ -91,6 +91,12 @@ Every project ships **two implementations (Python + Rust) in a single repository
 | [**PDF ↔ DOCX Converter**](https://github.com/AtomikSage/pdf-docx-converter) | Word COM and LibreOffice engines |
 | [**DEC ↔ HEX Converter**](https://github.com/AtomikSage/dec-hex-converter) | batch conversion, history |
 
+### 🤖 AI / MCP
+
+| Project | Description |
+|---|---|
+| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP server giving AI agents real sysadmin powers on Windows: 33 tools - services, startup, hosts, disks, screenshot, WoL. Single file, zero dependencies |
+
 ### 👨‍💻 Development
 
 | Project | Description |
@@ -219,6 +225,12 @@ Every project ships **two implementations (Python + Rust) in a single repository
 | [**Office Meta Cleaner**](https://github.com/AtomikSage/office-meta-cleaner) | очистка метаданных из docx/xlsx/pptx |
 | [**PDF ↔ DOCX Converter**](https://github.com/AtomikSage/pdf-docx-converter) | движки Word COM и LibreOffice |
 | [**DEC ↔ HEX Converter**](https://github.com/AtomikSage/dec-hex-converter) | пакетный перевод, история |
+
+### 🤖 AI / MCP
+
+| Проект | Описание |
+|---|---|
+| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP-сервер: AI-агенты получают права администратора Windows - 33 инструмента, один файл, ноль зависимостей |
 
 ### 👨‍💻 Разработка
 
