@@ -4,14 +4,14 @@
 
 ## 🚀 About Me
 
-Software developer focused on **practical tooling and automation**. I build self-contained utilities that solve real, everyday problems — file management, system administration, developer workflows — and I write every project twice: in **Python** and in **Rust**. Clean web UIs, zero unnecessary dependencies, single-file executables. My background includes industrial automation (programming controllers in JavaScript) and enterprise infrastructure, which taught me to make tools that are reliable and simple enough for anyone to use.
+Software developer focused on **practical tooling and automation**. I build self-contained utilities that solve real, everyday problems - file management, system administration, developer workflows - and I write every project twice: in **Python** and in **Rust**. Clean web UIs, zero unnecessary dependencies, single-file executables. My background includes industrial automation (programming controllers in JavaScript) and enterprise infrastructure, which taught me to make tools that are reliable and simple enough for anyone to use.
 
 ---
 
 ## 💼 What I Do
 
 - Design and development of **cross-platform utilities** in Python and Rust
-- **Self-contained desktop tools** with local web UIs — no Electron, no bloat, one file to run
+- **Self-contained desktop tools** with local web UIs - no Electron, no bloat, one file to run
 - **Automation of routine tasks:** batch file operations, system cleanup, service monitoring
 - **Developer tooling:** regex testing, HTTP client, JSON utilities, diff, hashing
 - **Industrial automation:** Wiren Board controllers, wb-rules engine (JavaScript ES5), sensors, relay control
@@ -51,7 +51,7 @@ Software developer focused on **practical tooling and automation**. I build self
 
 Every project ships **two implementations (Python + Rust) in a single repository**. Ready-to-run `.exe` files are in **Releases**.
 
-### 🧰 Hubs — everything in one window
+### 🧰 Hubs - everything in one window
 
 | Project | What's inside |
 |---|---|
@@ -149,14 +149,14 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 ## 🚀 Обо мне
 
-Разработчик ПО, специализация — **практичные инструменты и автоматизация**. Делаю самодостаточные утилиты, решающие реальные повседневные задачи: работа с файлами, администрирование системы, рабочие процессы разработчика. Каждый проект пишу дважды — на **Python** и на **Rust**. Аккуратные веб-интерфейсы, ноль лишних зависимостей, один исполняемый файл. За плечами — промышленная автоматизация (программирование контроллеров на JavaScript) и корпоративная инфраструктура: это научило меня делать надёжные инструменты, которыми может пользоваться кто угодно.
+Разработчик ПО, специализация - **практичные инструменты и автоматизация**. Делаю самодостаточные утилиты, решающие реальные повседневные задачи: работа с файлами, администрирование системы, рабочие процессы разработчика. Каждый проект пишу дважды - на **Python** и на **Rust**. Аккуратные веб-интерфейсы, ноль лишних зависимостей, один исполняемый файл. За плечами - промышленная автоматизация (программирование контроллеров на JavaScript) и корпоративная инфраструктура: это научило меня делать надёжные инструменты, которыми может пользоваться кто угодно.
 
 ---
 
 ## 💼 Чем занимаюсь
 
 - Проектирование и разработка **кроссплатформенных утилит** на Python и Rust
-- **Самодостаточные десктопные инструменты** с локальным веб-интерфейсом — без Electron, без лишнего веса, один файл для запуска
+- **Самодостаточные десктопные инструменты** с локальным веб-интерфейсом - без Electron, без лишнего веса, один файл для запуска
 - **Автоматизация рутины:** пакетные операции с файлами, очистка системы, мониторинг служб
 - **Инструменты разработчика:** тестер регулярных выражений, HTTP-клиент, JSON-утилиты, сравнение текстов, хеширование
 - **Промышленная автоматизация:** контроллеры Wiren Board, движок wb-rules (JavaScript ES5), датчики, управление реле
@@ -178,9 +178,9 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 ## 🔨 Проекты
 
-Каждый проект — в двух реализациях (**Python** + **Rust**) в одном репозитории. Готовый `.exe` — в **Releases**.
+Каждый проект - в двух реализациях (**Python** + **Rust**) в одном репозитории. Готовый `.exe` - в **Releases**.
 
-### 🧰 Хабы — всё в одном окне
+### 🧰 Хабы - всё в одном окне
 
 | Проект | Что внутри |
 |---|---|
@@ -230,7 +230,7 @@ Every project ships **two implementations (Python + Rust) in a single repository
 | [**Diff Viewer**](https://github.com/AtomikSage/diff-viewer) | построчное сравнение текстов с подсветкой |
 | [**Hash Tool**](https://github.com/AtomikSage/hash-tool) | MD5/SHA-1/SHA-256/SHA-512 текста и файлов, сверка с эталоном |
 
-> 💡 Rust-версии — один `.exe` без зависимостей: скачал из **Releases** и запустил.
+> 💡 Rust-версии - один `.exe` без зависимостей: скачал из **Releases** и запустил.
 > Веб-интерфейс на `localhost`, консоль не показывается, при закрытии вкладки программа выключается сама.
 
 ---
@@ -240,7 +240,7 @@ Every project ships **two implementations (Python + Rust) in a single repository
 - Разработал и внедрил **систему промышленной автоматизации** офисных помещений на контроллерах Wiren Board (датчики движения/освещения, управление реле, сценарии по рабочему времени)
 - Развернул **доменную инфраструктуру Windows Server** с AD, GPO и перемещаемыми профилями с нуля
 - Настроил **веб-сервер Apache** и **файловый сервер Samba** в корпоративной среде
-- Собрал портфолио из **25 open-source проектов**, большинство — на двух языках (Python + Rust)
+- Собрал портфолио из **25 open-source проектов**, большинство - на двух языках (Python + Rust)
 
 ---
 
