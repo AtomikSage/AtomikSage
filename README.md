@@ -1,29 +1,51 @@
-<div align="center">
-
-# AtomikSage
-
-### Python · Rust · утилиты без лишних зависимостей
-
-Пишу инструменты, которые решают реальные задачи: диагностика сети, работа с документами, автоматизация рутины.
-Каждый — на **Python** и на **Rust**, с веб-интерфейсом на `localhost`.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://microsoft.com/windows)
-
-</div>
+# 👋 Hi! I'm a Systems & Network Engineer
 
 ---
 
-## 🛠 Стек
+## 🚀 About Me
 
-**Языки:** Python, Rust, JavaScript, Bash, PowerShell
-**Сети и системы:** Windows Server, Active Directory, GPO, Apache, Samba, DNS, IPv6
-**Инструменты:** Git/GitHub, Docker, Visual Studio
+Systems and network engineer focused on building practical tools that solve real problems: network diagnostics, document processing, and automation of everyday tasks. I develop every project in **Python** and **Rust**, with clean web interfaces and zero unnecessary dependencies. Particularly passionate about network infrastructure, Windows environments, and writing fast, self-contained utilities that just work.
 
 ---
 
-## 📂 Проекты
+## 💼 What I Do
+
+- Development of cross-platform utilities in **Python** and **Rust**
+- Network diagnostics and DNS infrastructure tooling
+- Windows Server administration: **Active Directory, GPO, Apache, Samba**
+- Building self-contained desktop tools with web-based UIs (no Electron, no bloat)
+- Industrial automation: controllers, Modbus, scripting on embedded Linux
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=py,rust,js,bash,powershell,cs&theme=dark)](https://skillicons.dev)
+
+### Networking & Systems
+
+[![Systems](https://skillicons.dev/icons?i=windows,linux,debian,nginx,apache,git&theme=dark)](https://skillicons.dev)
+
+### Tools & Platforms
+
+[![Tools](https://skillicons.dev/icons?i=docker,visualstudio,vscode,github,postman,wordpress&theme=dark)](https://skillicons.dev)
+
+---
+
+## 🎯 Key Skills
+
+- **Network Engineering:** DNS, IPv6, TCP/IP, network diagnostics and troubleshooting
+- **System Administration:** Windows Server, AD, GPO, Linux (Debian-based)
+- **Web Services:** Apache, Nginx, Samba file sharing
+- **Development:** Python, Rust, JavaScript (ES5/ES6), PowerShell, Bash
+- **DevOps:** Git, GitHub, Docker, CI fundamentals
+- **Automation:** scripting, task automation, embedded controllers
+
+---
+
+## 🔨 Projects
 
 | Проект | Python | Rust |
 |---|---|---|
@@ -34,17 +56,34 @@
 | **DEC ↔ HEX Converter** — пакетный перевод, история | [→](https://github.com/AtomikSage/dec-hex-converter) | [→ exe](https://github.com/AtomikSage/dec-hex-converter-rust) |
 | **Network Fixer** — диагностика сети Windows (DNS + IPv6) | [→](https://github.com/AtomikSage/network-fixer) | — |
 
-> Все Rust-утилиты — один `.exe` без зависимостей: скачал из **Releases** и запустил.
+> 💡 Все Rust-утилиты — один `.exe` без зависимостей: скачал из **Releases** и запустил.
 > Веб-интерфейс на `localhost`, консоль не показывается, при закрытии вкладки программа выключается сама.
 
 ---
 
-## 📊 Статистика
+## 📈 Currently Learning
+
+- Advanced Rust patterns and async programming
+- Kubernetes and container orchestration
+- Network automation with Python (Netmiko, NAPALM)
+- Security best practices and hardening
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+*Always open to new challenges and interesting projects!* 🚀
 
 </div>
