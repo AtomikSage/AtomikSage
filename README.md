@@ -134,9 +134,11 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026)
+![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026&cache_seconds=1800&v=20261221)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&v=20261221)
 
 </div>
 
@@ -269,9 +271,11 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026)
+![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026&cache_seconds=1800&v=20261221)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&v=20261221)
 
 </div>
 
