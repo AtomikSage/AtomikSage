@@ -42,7 +42,7 @@ Systems and network engineer focused on building practical tools that solve real
 - **Web Services:** Apache, Nginx, Samba file sharing
 - **Industrial Automation:** Wiren Board (wb-rules), Modbus, sensor integration, I/O signal tables
 - **Development:** Python, Rust, JavaScript (ES5/ES6), C#/.NET, PowerShell, Bash
-- **3D & Graphics:** Unity basics, 3D editor development (coursework)
+- **3D & Graphics:** Unity basics, 3D editor development
 - **DevOps:** Git, GitHub, Docker, CI fundamentals
 
 ---
