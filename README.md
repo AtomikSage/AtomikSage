@@ -4,7 +4,7 @@
 
 ## 🚀 About Me
 
-Software developer focused on **practical tooling and automation**. I build self-contained utilities that solve real, everyday problems - file management, system administration, developer workflows - and I write every project twice: in **Python** and in **Rust**. Clean web UIs, zero unnecessary dependencies, single-file executables. My background includes industrial automation (programming controllers in JavaScript) and enterprise infrastructure, which taught me to make tools that are reliable and simple enough for anyone to use.
+Software developer focused on **practical tooling and automation**. I build self-contained utilities that solve real, everyday problems - file management, system administration, developer workflows - and I write most of them twice: in **Python** and in **Rust**. Clean web UIs, zero unnecessary dependencies, single-file executables. My background includes industrial automation (programming controllers in JavaScript) and enterprise infrastructure, which taught me to make tools that are reliable and simple enough for anyone to use.
 
 ---
 
@@ -12,6 +12,7 @@ Software developer focused on **practical tooling and automation**. I build self
 
 - Design and development of **cross-platform utilities** in Python and Rust
 - **Self-contained desktop tools** with local web UIs - no Electron, no bloat, one file to run
+- **MCP servers for AI agents:** 69 tools across two servers, published to the Official MCP Registry
 - **Automation of routine tasks:** batch file operations, system cleanup, service monitoring
 - **Developer tooling:** regex testing, HTTP client, JSON utilities, diff, hashing
 - **Industrial automation:** Wiren Board controllers, wb-rules engine (JavaScript ES5), sensors, relay control
@@ -49,16 +50,16 @@ Software developer focused on **practical tooling and automation**. I build self
 
 ## 🔨 Projects
 
-Every project ships **two implementations (Python + Rust) in a single repository**. Ready-to-run `.exe` files are in **Releases**.
+Standalone utilities ship **two implementations (Python + Rust) in a single repository**. Ready-to-run `.exe` files are in **Releases**.
 
 ### 🧰 Hubs - everything in one window
 
 | Project | What's inside |
 |---|---|
-| [**Net Tools**](https://github.com/AtomikSage/net-tools) | network center: DNS test, port scanner, device discovery, Wi-Fi, WoL |
-| [**Admin Tools**](https://github.com/AtomikSage/admin-tools) | admin center: startup, services, hosts file, password generator |
-| [**File Tools**](https://github.com/AtomikSage/file-tools) | file center: duplicates, batch rename, temp cleaner, PDF/DOCX, metadata |
-| [**Dev Tools**](https://github.com/AtomikSage/dev-tools) | developer hub: Regex, HTTP, JSON, Diff, Hash, DEC↔HEX |
+| [**Net Tools**](https://github.com/AtomikSage/net-tools) | network center: DNS test, port scanner, LAN discovery, Wi-Fi, connection quality, speed test, SSL check, IP/WHOIS, WoL |
+| [**Admin Tools**](https://github.com/AtomikSage/admin-tools) | admin center: startup, services, hosts file, password generator, env editor, battery report |
+| [**File Tools**](https://github.com/AtomikSage/file-tools) | file center: duplicates, batch rename, temp cleaner, PDF/DOCX, metadata, encoding converter, file splitter |
+| [**Dev Tools**](https://github.com/AtomikSage/dev-tools) | developer hub: Regex, HTTP, JSON, Diff, Hash, DEC↔HEX, Timestamp, JWT Decoder, Color Converter |
 
 ### 🌐 Network
 
@@ -95,7 +96,8 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 | Project | Description |
 |---|---|
-| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP server giving AI agents real sysadmin powers on Windows: 33 tools - services, startup, hosts, disks, screenshot, WoL. Single file, zero dependencies |
+| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP server giving AI agents real sysadmin powers on Windows: 45 tools - services, startup, hosts, disks, processes, screenshot, WoL. Single file, zero dependencies |
+| [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 24 network diagnostics tools for AI agents: ping, port scans, DNS benchmarks, speed test, SSL, traceroute, WHOIS. Cross-platform, published in the Official MCP Registry |
 
 ### 👨‍💻 Development
 
@@ -117,7 +119,8 @@ Every project ships **two implementations (Python + Rust) in a single repository
 - Developed and deployed **industrial automation system** for office premises on Wiren Board controllers (motion/light sensors, relay control, work-hours scenarios)
 - Deployed **Windows Server domain infrastructure** with AD, GPO, and roaming profiles from scratch
 - Set up **Apache web server** and **Samba file server** in enterprise environment
-- Built a full portfolio of **25 open-source projects**, most in two languages each (Python + Rust)
+- Built a full portfolio of **27 open-source projects**, most in two languages each (Python + Rust)
+- Published **two MCP servers** for AI agents: net-admin-mcp is in the Official MCP Registry, both are listed on the Glama catalog
 
 ---
 
@@ -157,7 +160,7 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 ## 🚀 Обо мне
 
-Разработчик ПО, специализация - **практичные инструменты и автоматизация**. Делаю самодостаточные утилиты, решающие реальные повседневные задачи: работа с файлами, администрирование системы, рабочие процессы разработчика. Каждый проект пишу дважды - на **Python** и на **Rust**. Аккуратные веб-интерфейсы, ноль лишних зависимостей, один исполняемый файл. За плечами - промышленная автоматизация (программирование контроллеров на JavaScript) и корпоративная инфраструктура: это научило меня делать надёжные инструменты, которыми может пользоваться кто угодно.
+Разработчик ПО, специализация - **практичные инструменты и автоматизация**. Делаю самодостаточные утилиты, решающие реальные повседневные задачи: работа с файлами, администрирование системы, рабочие процессы разработчика. Большинство проектов пишу дважды - на **Python** и на **Rust**. Аккуратные веб-интерфейсы, ноль лишних зависимостей, один исполняемый файл. За плечами - промышленная автоматизация (программирование контроллеров на JavaScript) и корпоративная инфраструктура: это научило меня делать надёжные инструменты, которыми может пользоваться кто угодно.
 
 ---
 
@@ -165,6 +168,7 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 - Проектирование и разработка **кроссплатформенных утилит** на Python и Rust
 - **Самодостаточные десктопные инструменты** с локальным веб-интерфейсом - без Electron, без лишнего веса, один файл для запуска
+- **MCP-серверы для AI-агентов:** 69 инструментов в двух серверах, публикация в Official MCP Registry
 - **Автоматизация рутины:** пакетные операции с файлами, очистка системы, мониторинг служб
 - **Инструменты разработчика:** тестер регулярных выражений, HTTP-клиент, JSON-утилиты, сравнение текстов, хеширование
 - **Промышленная автоматизация:** контроллеры Wiren Board, движок wb-rules (JavaScript ES5), датчики, управление реле
@@ -186,16 +190,16 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 ## 🔨 Проекты
 
-Каждый проект - в двух реализациях (**Python** + **Rust**) в одном репозитории. Готовый `.exe` - в **Releases**.
+Отдельные утилиты - в двух реализациях (**Python** + **Rust**) в одном репозитории. Готовый `.exe` - в **Releases**.
 
 ### 🧰 Хабы - всё в одном окне
 
 | Проект | Что внутри |
 |---|---|
-| [**Net Tools**](https://github.com/AtomikSage/net-tools) | сетевой центр: DNS-тест, сканер портов, обнаружение устройств, Wi-Fi, WoL |
-| [**Admin Tools**](https://github.com/AtomikSage/admin-tools) | админ-центр: автозагрузка, службы, hosts, генератор паролей |
-| [**File Tools**](https://github.com/AtomikSage/file-tools) | файловый центр: дубли, переименование, очистка, PDF/DOCX, метаданные |
-| [**Dev Tools**](https://github.com/AtomikSage/dev-tools) | хаб разработчика: Regex, HTTP, JSON, Diff, Hash, DEC↔HEX |
+| [**Net Tools**](https://github.com/AtomikSage/net-tools) | сетевой центр: DNS-тест, сканер портов, обнаружение устройств, Wi-Fi, качество канала, тест скорости, SSL, IP/WHOIS, WoL |
+| [**Admin Tools**](https://github.com/AtomikSage/admin-tools) | админ-центр: автозагрузка, службы, hosts, генератор паролей, редактор переменных среды, отчёт о батарее |
+| [**File Tools**](https://github.com/AtomikSage/file-tools) | файловый центр: дубли, переименование, очистка, PDF/DOCX, метаданные, кодировки, разрезание файлов |
+| [**Dev Tools**](https://github.com/AtomikSage/dev-tools) | хаб разработчика: Regex, HTTP, JSON, Diff, Hash, DEC↔HEX, Timestamp, JWT Decoder, Color Converter |
 
 ### 🌐 Сеть
 
@@ -232,7 +236,8 @@ Every project ships **two implementations (Python + Rust) in a single repository
 
 | Проект | Описание |
 |---|---|
-| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP-сервер: AI-агенты получают права администратора Windows - 33 инструмента, один файл, ноль зависимостей |
+| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP-сервер: AI-агенты получают права администратора Windows - 45 инструментов: службы, автозагрузка, hosts, диски, процессы, скриншот, WoL. Один файл, ноль зависимостей |
+| [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 24 инструмента сетевой диагностики для AI-агентов: ping, скан портов, DNS-бенчмарки, тест скорости, SSL, трассировка, WHOIS. Кроссплатформенный, опубликован в Official MCP Registry |
 
 ### 👨‍💻 Разработка
 
@@ -254,7 +259,8 @@ Every project ships **two implementations (Python + Rust) in a single repository
 - Разработал и внедрил **систему промышленной автоматизации** офисных помещений на контроллерах Wiren Board (датчики движения/освещения, управление реле, сценарии по рабочему времени)
 - Развернул **доменную инфраструктуру Windows Server** с AD, GPO и перемещаемыми профилями с нуля
 - Настроил **веб-сервер Apache** и **файловый сервер Samba** в корпоративной среде
-- Собрал портфолио из **25 open-source проектов**, большинство - на двух языках (Python + Rust)
+- Собрал портфолио из **27 open-source проектов**, большинство - на двух языках (Python + Rust)
+- Опубликовал **два MCP-сервера** для AI-агентов: net-admin-mcp - в Official MCP Registry, оба представлены в каталоге Glama
 
 ---
 
