@@ -96,8 +96,8 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 | Project | Description |
 |---|---|
-| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP server giving AI agents real sysadmin powers on Windows: 45 tools - services, startup, hosts, disks, processes, screenshot, WoL. Single file, zero dependencies |
-| [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 24 network diagnostics tools for AI agents: ping, port scans, DNS benchmarks, speed test, SSL, traceroute, WHOIS. Cross-platform, published in the Official MCP Registry |
+| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP server giving AI agents real sysadmin powers on Windows: 47 tools - services, startup, hosts, disks, processes, screenshot, WoL. Single file, zero dependencies |
+| [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 30 network diagnostics tools for AI agents: ping, port scans, DNS benchmarks, speed test, SSL, traceroute, WHOIS. Cross-platform, published in the Official MCP Registry |
 
 ### 👨‍💻 Development
 
@@ -236,8 +236,8 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 | Проект | Описание |
 |---|---|
-| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP-сервер: AI-агенты получают права администратора Windows - 45 инструментов: службы, автозагрузка, hosts, диски, процессы, скриншот, WoL. Один файл, ноль зависимостей |
-| [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 24 инструмента сетевой диагностики для AI-агентов: ping, скан портов, DNS-бенчмарки, тест скорости, SSL, трассировка, WHOIS. Кроссплатформенный, опубликован в Official MCP Registry |
+| [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP-сервер: AI-агенты получают права администратора Windows - 47 инструментов: службы, автозагрузка, hosts, диски, процессы, скриншот, WoL. Один файл, ноль зависимостей |
+| [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 30 инструментов сетевой диагностики для AI-агентов: ping, скан портов, DNS-бенчмарки, тест скорости, SSL, трассировка, WHOIS. Кроссплатформенный, опубликован в Official MCP Registry |
 
 ### 👨‍💻 Разработка
 
