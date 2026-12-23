@@ -98,6 +98,7 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 |---|---|
 | [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP server giving AI agents real sysadmin powers on Windows: 47 tools - services, startup, hosts, disks, processes, screenshot, WoL. Single file, zero dependencies |
 | [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 30 network diagnostics tools for AI agents: ping, port scans, DNS benchmarks, speed test, SSL, traceroute, WHOIS. Cross-platform, published in the Official MCP Registry |
+| [**dev-tools-mcp**](https://github.com/AtomikSage/dev-tools-mcp) | 18 developer toolbox tools for AI agents: JSON, base64/URL, JWT, regex, hashes, timestamps, colors, cron, diff. Cross-platform, published in the Official MCP Registry |
 
 ### 👨‍💻 Development
 
@@ -119,8 +120,8 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 - Developed and deployed **industrial automation system** for office premises on Wiren Board controllers (motion/light sensors, relay control, work-hours scenarios)
 - Deployed **Windows Server domain infrastructure** with AD, GPO, and roaming profiles from scratch
 - Set up **Apache web server** and **Samba file server** in enterprise environment
-- Built a full portfolio of **27 open-source projects**, most in two languages each (Python + Rust)
-- Published **two MCP servers** for AI agents: net-admin-mcp is in the Official MCP Registry, both are listed on the Glama catalog
+- Built a full portfolio of **28 open-source projects**, most in two languages each (Python + Rust)
+- Published **three MCP servers** for AI agents: net-admin-mcp and dev-tools-mcp are in the Official MCP Registry, all are listed on the Glama catalog
 
 ---
 
@@ -238,6 +239,7 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 |---|---|
 | [**win-admin-mcp**](https://github.com/AtomikSage/win-admin-mcp) | MCP-сервер: AI-агенты получают права администратора Windows - 47 инструментов: службы, автозагрузка, hosts, диски, процессы, скриншот, WoL. Один файл, ноль зависимостей |
 | [**net-admin-mcp**](https://github.com/AtomikSage/net-admin-mcp) | 30 инструментов сетевой диагностики для AI-агентов: ping, скан портов, DNS-бенчмарки, тест скорости, SSL, трассировка, WHOIS. Кроссплатформенный, опубликован в Official MCP Registry |
+| [**dev-tools-mcp**](https://github.com/AtomikSage/dev-tools-mcp) | 18 инструментов разработчика для AI-агентов: JSON, base64/URL, JWT, regex, хэши, таймстемпы, цвета, cron, diff. Кроссплатформенный, опубликован в Official MCP Registry |
 
 ### 👨‍💻 Разработка
 
@@ -259,8 +261,8 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 - Разработал и внедрил **систему промышленной автоматизации** офисных помещений на контроллерах Wiren Board (датчики движения/освещения, управление реле, сценарии по рабочему времени)
 - Развернул **доменную инфраструктуру Windows Server** с AD, GPO и перемещаемыми профилями с нуля
 - Настроил **веб-сервер Apache** и **файловый сервер Samba** в корпоративной среде
-- Собрал портфолио из **27 open-source проектов**, большинство - на двух языках (Python + Rust)
-- Опубликовал **два MCP-сервера** для AI-агентов: net-admin-mcp - в Official MCP Registry, оба представлены в каталоге Glama
+- Собрал портфолио из **28 open-source проектов**, большинство - на двух языках (Python + Rust)
+- Опубликовал **три MCP-сервера** для AI-агентов: net-admin-mcp и dev-tools-mcp - в Official MCP Registry, все представлены в каталоге Glama
 
 ---
 
