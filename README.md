@@ -139,11 +139,11 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026&cache_seconds=1800&v=20261222)
+![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026&cache_seconds=1800&v=20261224)
 
-![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261222)
+![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261224)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&v=20261222)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&v=20261224)
 
 </div>
 
@@ -281,11 +281,11 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026&cache_seconds=1800&v=20261222)
+![Stats](https://github-readme-stats.vercel.app/api?username=AtomikSage&show_icons=true&theme=github_dark&hide_border=true&commits_year=2026&cache_seconds=1800&v=20261224)
 
-![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261222)
+![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261224)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&v=20261222)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtomikSage&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800&v=20261224)
 
 </div>
 
