@@ -139,11 +139,13 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 <div align="center">
 
-![Stats](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/0-profile-details.svg)
+![Stats](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/overview.svg#gh-dark-mode-only)
+![Stats](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/overview.svg#gh-light-mode-only)
 
 ![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261224)
 
-![Top Langs](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/2-most-commit-language.svg)
+![Top Langs](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/languages.svg#gh-dark-mode-only)
+![Top Langs](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/languages.svg#gh-light-mode-only)
 
 </div>
 
@@ -281,11 +283,13 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 <div align="center">
 
-![Stats](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/0-profile-details.svg)
+![Stats](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/overview.svg#gh-dark-mode-only)
+![Stats](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/overview.svg#gh-light-mode-only)
 
 ![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261224)
 
-![Top Langs](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/2-most-commit-language.svg)
+![Top Langs](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/languages.svg#gh-dark-mode-only)
+![Top Langs](https://raw.githubusercontent.com/AtomikSage/github-stats/generated/languages.svg#gh-light-mode-only)
 
 </div>
 
