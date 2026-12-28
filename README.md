@@ -139,7 +139,7 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 <div align="center">
 
-![Stats](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/3-stats.svg)
+![Stats](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/0-profile-details.svg)
 
 ![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261224)
 
@@ -281,7 +281,7 @@ Standalone utilities ship **two implementations (Python + Rust) in a single repo
 
 <div align="center">
 
-![Stats](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/3-stats.svg)
+![Stats](https://raw.githubusercontent.com/AtomikSage/AtomikSage/main/profile-summary-card-output/github_dark/0-profile-details.svg)
 
 ![Streak](https://streak-stats.demolab.com?user=AtomikSage&theme=github-dark&hide_border=true&date_format=j%20M%5B%20Y%5D&v=20261224)
 
